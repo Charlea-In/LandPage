@@ -11,6 +11,7 @@ Sitio web de Charléa: una portada principal, una página por cada línea de la 
 ```
 /
 ├── index.html                  Portada principal
+├── 404.html                    Redirecciones de enlaces antiguos
 ├── marcas/
 │   ├── invitaciones.html       Charléa Invitaciones
 │   ├── weddings/index.html     Charléa Weddings
@@ -28,7 +29,7 @@ Sitio web de Charléa: una portada principal, una página por cada línea de la 
 └── README.md
 ```
 
-Las carpetas antiguas (`demo1`–`demo5`, `Charleaweedings`) y los archivos `invitaciones.html`, `digital.html` y `solutions.html` de la raíz se conservan como **redirecciones** para que los enlaces y códigos QR ya compartidos sigan funcionando.
+`404.html` conserva la compatibilidad: si alguien abre una ruta antigua (`/invitaciones.html`, `/demo2/`, `/Charleaweedings/`, etc.), lo redirige automáticamente a su nueva ubicación manteniendo el `?query` y el `#hash`.
 
 ## Páginas de cada marca
 

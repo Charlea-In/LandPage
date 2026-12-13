@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página no encontrada — Charléa</title>
+<meta name="robots" content="noindex, follow">
+<style>
+  :root{
+    --paper:#f6f4ef;
+    --ink:#2c2a26;
+    --muted:#6f6b62;
+    --violet:#6b5b94;
+    --violet-soft:#8a7ab5;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    display:grid;
+    place-items:center;
+    padding:32px;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    text-align:center;
+  }
+  .card{max-width:460px}
+  .seal{
+    width:64px;height:64px;
+    margin:0 auto 26px;
+    display:grid;place-items:center;
+    border-radius:50%;
+    background:radial-gradient(circle at 35% 30%,#e3c887,#b8913f);
+    color:#fff8e6;
+    font-family:"Playfair Display",Georgia,serif;
+    font-size:1.5rem;
+    box-shadow:0 10px 24px rgba(120,90,30,.28);
+  }
+  .eyebrow{
+    margin:0 0 12px;
+    font-size:.7rem;
+    font-weight:700;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+  h1{
+    margin:0 0 16px;
+    font-family:"Playfair Display",Georgia,serif;
+    font-weight:500;
+    font-size:clamp(1.8rem,5vw,2.5rem);
+    line-height:1.1;
+  }
+  h1 em{color:var(--violet);font-style:italic}
+  p{margin:0 0 28px;line-height:1.65;color:var(--muted)}
+  a.btn{
+    display:inline-flex;
+    align-items:center;
+    gap:.5rem;
+    min-height:48px;
+    padding:0 22px;
+    border-radius:999px;
+    background:var(--ink);
+    color:#fff;
+    font-weight:600;
+    text-decoration:none;
+    transition:background .2s ease;
+  }
+  a.btn:hover,a.btn:focus-visible{background:var(--violet)}
+  a.btn:focus-visible{outline:3px solid var(--violet-soft);outline-offset:3px}
+  .small{margin-top:18px;font-size:.85rem}
+  .small a{color:var(--violet)}
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="seal" aria-hidden="true">Ch.</div>
+    <p class="eyebrow">Error 404 · Charléa</p>
+    <h1>Esta página se <em>mudó</em>.</h1>
+    <p id="msg">Estamos buscando la dirección correcta…</p>
+    <a class="btn" id="go" href="/LandPage/">Ir a Charléa →</a>
+    <p class="small"><a href="/LandPage/">Volver al inicio</a></p>
+  </main>
+  <script>
+    (function () {
+      // Base del sitio: funciona en /LandPage/ y también en un dominio propio.
+      var path = location.pathname;
+      var marker = '/LandPage/';
+      var base = path.indexOf(marker) !== -1
+        ? path.slice(0, path.indexOf(marker) + '/LandPage'.length)
+        : '';
+      var route = path.slice(base.length) || '/';
+      var homeUrl = base + '/';
+
+      // Enlaces de respaldo, también válidos en un dominio propio.
+      document.getElementById('go').setAttribute('href', homeUrl);
+      var smallLink = document.querySelector('.small a');
+      if (smallLink) smallLink.setAttribute('href', homeUrl);
+
+      // Rutas antiguas -> rutas nuevas. Se conserva ?query y #hash.
+      var routes = [
+        [/^\/invitaciones\.html$/i,            '/marcas/invitaciones.html'],
+        [/^\/digital\.html$/i,                 '/marcas/digital.html'],
+        [/^\/solutions\.html$/i,               '/marcas/solutions.html'],
+        [/^\/Charleaweedings(\/.*)?$/i,        '/marcas/weddings/'],
+        [/^\/demo1(\/.*)?$/i,                  '/demos/compromiso-jacky-charlie/'],
+        [/^\/demo2(\/.*)?$/i,                  '/demos/cumpleanos-jacky-19/'],
+        [/^\/demo3(\/.*)?$/i,                  '/demos/xv-anos/'],
+        [/^\/demo4(\/.*)?$/i,                  '/demos/boda-sofia-alejandro/'],
+        [/^\/demo5(\/.*)?$/i,                  '/demos/cumpleanos-17/birthday-invitation.html']
+      ];
+
+      var dest = null;
+      for (var i = 0; i < routes.length; i++) {
+        if (routes[i][0].test(route)) { dest = routes[i][1]; break; }
+      }
+
+      if (dest) {
+        var url = base + dest + location.search + location.hash;
+        document.getElementById('msg').textContent = 'Te estamos llevando a la nueva dirección…';
+        document.getElementById('go').setAttribute('href', url);
+        location.replace(url);
+      } else {
+        document.getElementById('msg').textContent = 'La página que buscas no existe o cambió de lugar.';
+      }
+    })();
+  </script>
+</body>
+</html>
