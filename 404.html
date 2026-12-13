@@ -77,7 +77,7 @@
   <main class="card">
     <div class="seal" aria-hidden="true">Ch.</div>
     <p class="eyebrow">Error 404 · Charléa</p>
-    <h1>Esta página se <em>mudó</em>.</h1>
+    <h1 id="title">Esta página se <em>mudó</em>.</h1>
     <p id="msg">Estamos buscando la dirección correcta…</p>
     <a class="btn" id="go" href="/LandPage/">Ir a Charléa →</a>
     <p class="small"><a href="/LandPage/">Volver al inicio</a></p>
@@ -122,6 +122,7 @@
         document.getElementById('go').setAttribute('href', url);
         location.replace(url);
       } else {
+        document.getElementById('title').innerHTML = 'Esta página no <em>existe</em>.';
         document.getElementById('msg').textContent = 'La página que buscas no existe o cambió de lugar.';
       }
     })();
