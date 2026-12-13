@@ -38,6 +38,11 @@ Sitio web de Charléa: una portada principal, una página por cada línea de la 
 - [Charléa Digital](https://charlea-in.github.io/LandPage/marcas/digital.html) — juegos y experiencias interactivas. Edita `marcas/digital.html`.
 - [Charléa Solutions](https://charlea-in.github.io/LandPage/marcas/solutions.html) — páginas web y sistemas para negocios. Edita `marcas/solutions.html`.
 
+Los demos de **barbería** y **salón** que se muestran en Solutions viven en repositorios independientes y se enlazan desde esa página:
+
+- [Barbería — Norte Barbería](https://charlea-in.github.io/Barberia-Demo/)
+- [Salón — Aurea Salón](https://charlea-in.github.io/Salon-demo/)
+
 ## ¿Qué archivo cambio?
 
 - **Portada, descripción de las marcas o enlaces:** `index.html`.

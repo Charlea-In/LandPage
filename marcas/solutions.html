@@ -1,13 +1,358 @@
 <!doctype html>
 <html lang="es">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f6f2">
-<meta name="description" content="Páginas web y sistemas para empresas, creados por Charléa Solutions."><link rel="icon" type="image/png" href="../assets/brand/logo-charlea.png"><title>Charléa Solutions — Tecnología para tu negocio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f2">
+<meta name="description" content="Páginas web, reservas y sistemas para negocios, creados por Charléa Solutions. Prueba los demos de barbería y salón.">
+<link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+<title>Charléa Solutions — Tecnología para tu negocio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f7f6f2;--ink:#20201f;--muted:#686862;--line:#deddd6;--accent:#617994;--tint:#eaf0f4;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans)}a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 42px));margin:auto}.nav{height:78px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.brand{font:600 1.15rem var(--serif)}.brand b{font:700 .68rem var(--sans);letter-spacing:.14em;color:var(--accent);margin-left:8px}.back{font-size:.82rem;color:var(--muted)}.back:hover{color:var(--accent)}.hero{padding:95px 0 73px;max-width:900px}.tag{font-size:.72rem;letter-spacing:.17em;text-transform:uppercase;color:var(--accent);font-weight:700}.hero h1{font:500 clamp(3.2rem,8vw,6rem)/1 var(--serif);letter-spacing:-.055em;margin:22px 0}.hero h1 em{color:var(--accent)}.hero p{font-size:1.05rem;color:var(--muted);line-height:1.8;max-width:650px}.section{padding:0 0 88px}.section h2{font:500 2.1rem var(--serif);margin:0 0 22px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.item{min-height:180px;border:1px solid var(--line);background:white;border-radius:17px;padding:23px;display:flex;flex-direction:column;justify-content:space-between}.item span{font-size:1.5rem;color:var(--accent)}.item h3{font:600 1.35rem var(--serif);margin:20px 0 7px}.item p{margin:0;color:var(--muted);font-size:.84rem;line-height:1.65}.note{background:var(--tint);border-radius:18px;padding:25px 28px;color:var(--muted);line-height:1.7;margin-top:18px}.note strong{color:var(--ink)}.footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);font-size:.76rem;display:flex;justify-content:space-between}@media(max-width:750px){.grid{grid-template-columns:1fr 1fr}}@media(max-width:560px){.hero{padding:72px 0 55px}.grid{grid-template-columns:1fr}.item{min-height:145px}.footer{gap:10px;flex-direction:column}}
-</style></head><body>
-<header class="wrap nav"><a class="brand" href="../index.html">Charléa <b>SOLUTIONS</b></a><a class="back" href="../index.html">← Todas las marcas</a></header>
-<main class="wrap"><section class="hero"><div class="tag">Diseño web · Sistemas · Negocios</div><h1>Tu negocio merece<br>una solución <em>a su medida.</em></h1><p>Diseñamos páginas web y herramientas digitales que ayudan a los negocios a ofrecer sus servicios y organizar mejor su día a día.</p></section>
-<section class="section"><h2>Soluciones para distintos sectores</h2><div class="grid"><article class="item"><span>✂</span><div><h3>Barberías y salones</h3><p>Presencia web y herramientas para facilitar la atención.</p></div></article><article class="item"><span>◷</span><div><h3>Renta de vehículos</h3><p>Experiencias para mostrar vehículos y gestionar solicitudes.</p></div></article><article class="item"><span>◎</span><div><h3>Canchas deportivas</h3><p>Consulta de horarios y gestión de reservaciones.</p></div></article><article class="item"><span>⌂</span><div><h3>Restaurantes</h3><p>Menús y soluciones digitales para atender a tus clientes.</p></div></article><article class="item"><span>✦</span><div><h3>Otros negocios</h3><p>Ideas adaptadas a las necesidades de cada proyecto.</p></div></article></div><div class="note"><strong>Cada negocio funciona distinto.</strong> Por eso las páginas y sistemas se plantean según el servicio, el equipo y las necesidades de cada sector.</div></section></main>
-<footer class="wrap footer"><span>Charléa Solutions</span><a href="../index.html">Volver a Charléa ↗</a></footer></body></html>
+  :root{
+    --bg:#f7f6f2;
+    --panel:#fffdf9;
+    --ink:#20201f;
+    --muted:#686862;
+    --line:#deddd6;
+    --accent:#4c617f;
+    --accent-deep:#394b65;
+    --tint:#e8eef5;
+    --serif:'Playfair Display',Georgia,serif;
+    --sans:'DM Sans',Arial,sans-serif;
+    --ease:cubic-bezier(.2,.7,.2,1);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:96px}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:var(--sans);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{width:min(1120px,calc(100% - 42px));margin:auto}
+  :focus-visible{outline:3px solid color-mix(in srgb,var(--accent) 70%,white);outline-offset:3px;border-radius:6px}
+
+  /* ---------- Header ---------- */
+  .nav{
+    min-height:78px;
+    border-bottom:1px solid var(--line);
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+  }
+  .brand{font:600 1.15rem var(--serif);display:inline-flex;align-items:center}
+  .brand b{
+    font:700 .66rem var(--sans);
+    letter-spacing:.16em;
+    color:var(--accent);
+    margin-left:9px;
+  }
+  .nav-links{display:flex;align-items:center;gap:28px;font-size:.82rem;color:var(--muted)}
+  .nav-links a{transition:color .2s var(--ease)}
+  .nav-links a:hover{color:var(--accent)}
+  .nav-cta{
+    display:inline-flex;align-items:center;gap:.45rem;
+    min-height:42px;padding:0 18px;border-radius:999px;
+    background:var(--ink);color:#fff;font-size:.8rem;font-weight:600;
+    transition:background .2s var(--ease);
+  }
+  .nav-cta:hover{background:var(--accent)}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:88px 0 64px;max-width:940px}
+  .tag{
+    font-size:.71rem;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;
+  }
+  .hero h1{
+    font:500 clamp(2.7rem,6.6vw,5.1rem)/.99 var(--serif);
+    letter-spacing:-.05em;
+    margin:24px 0 22px;
+  }
+  .hero h1 em{color:var(--accent);font-style:italic}
+  .hero p{font-size:1.05rem;color:var(--muted);line-height:1.8;max-width:640px;margin:0}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+    min-height:48px;padding:0 22px;border-radius:999px;
+    font-size:.88rem;font-weight:600;border:1px solid transparent;
+    transition:background .2s var(--ease),color .2s var(--ease),border-color .2s var(--ease),transform .2s var(--ease);
+  }
+  .btn:hover{transform:translateY(-1px)}
+  .btn-dark{background:var(--ink);color:#fff}
+  .btn-dark:hover{background:var(--accent)}
+  .btn-line{border-color:var(--line);background:transparent;color:var(--ink)}
+  .btn-line:hover{border-color:var(--accent);color:var(--accent)}
+  .btn-accent{background:var(--accent);color:#fff}
+  .btn-accent:hover{background:var(--accent-deep)}
+
+  /* ---------- Section heads ---------- */
+  .section{padding:0 0 88px}
+  .section-head{
+    display:flex;align-items:end;justify-content:space-between;
+    gap:28px;margin-bottom:26px;border-top:1px solid var(--line);padding-top:28px;
+  }
+  .section-head h2{font:500 clamp(1.7rem,3.4vw,2.3rem)/1.1 var(--serif);margin:8px 0 0;letter-spacing:-.02em}
+  .section-head .kicker{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0}
+  .section-lead{margin:0;max-width:360px;color:var(--muted);font-size:.88rem;line-height:1.7}
+
+  /* ---------- Demos ---------- */
+  .demo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  .demo-card{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:22px;
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    transition:transform .25s var(--ease),box-shadow .25s var(--ease),border-color .25s var(--ease);
+  }
+  .demo-card:hover{
+    transform:translateY(-3px);
+    border-color:color-mix(in srgb,var(--accent) 34%,white);
+    box-shadow:0 22px 50px rgba(40,45,55,.11);
+  }
+  .demo-cover{position:relative;display:block;overflow:hidden;background:var(--tint);aspect-ratio:16/10}
+  .demo-cover img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .5s var(--ease)}
+  .demo-card:hover .demo-cover img{transform:scale(1.025)}
+  .demo-open{
+    position:absolute;right:14px;bottom:14px;
+    display:inline-flex;align-items:center;gap:.4rem;
+    padding:9px 14px;border-radius:999px;
+    background:rgba(20,20,18,.82);color:#fff;
+    font-size:.72rem;font-weight:600;letter-spacing:.02em;
+    backdrop-filter:blur(6px);
+  }
+  .demo-body{padding:24px 24px 26px;display:flex;flex-direction:column;flex:1}
+  .demo-top{display:flex;align-items:center;gap:10px;justify-content:space-between;margin-bottom:10px}
+  .demo-type{font-size:.66rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--accent)}
+  .demo-status{font-size:.68rem;color:var(--muted);display:inline-flex;align-items:center;gap:6px}
+  .demo-status::before{content:"";width:6px;height:6px;border-radius:50%;background:#4f8a63}
+  .demo-body h3{font:600 1.65rem/1.1 var(--serif);margin:0 0 8px;letter-spacing:-.01em}
+  .demo-body p{margin:0 0 16px;color:var(--muted);font-size:.88rem;line-height:1.7}
+  .demo-feats{display:flex;flex-wrap:wrap;gap:7px;list-style:none;padding:0;margin:0 0 20px}
+  .demo-feats li{
+    font-size:.7rem;font-weight:600;color:var(--accent-deep);
+    background:var(--tint);border-radius:999px;padding:6px 10px;
+  }
+  .demo-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+  .demo-actions .btn{min-height:42px;padding:0 15px;font-size:.78rem}
+  .demo-note{
+    margin:20px 0 0;font-size:.76rem;color:var(--muted);
+    display:flex;gap:8px;align-items:flex-start;line-height:1.6;
+  }
+  .demo-note svg{flex:none;margin-top:2px;color:var(--accent)}
+
+  /* ---------- Sectores ---------- */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+  .item{
+    min-height:180px;border:1px solid var(--line);background:var(--panel);
+    border-radius:17px;padding:23px;display:flex;flex-direction:column;justify-content:space-between;
+    transition:border-color .2s var(--ease),transform .2s var(--ease);
+  }
+  .item:hover{border-color:color-mix(in srgb,var(--accent) 34%,white);transform:translateY(-2px)}
+  .item svg{color:var(--accent)}
+  .item h3{font:600 1.32rem/1.15 var(--serif);margin:20px 0 7px}
+  .item p{margin:0;color:var(--muted);font-size:.84rem;line-height:1.65}
+  .note{
+    background:var(--tint);border-radius:18px;padding:25px 28px;
+    color:var(--muted);line-height:1.7;margin-top:18px;font-size:.9rem;
+  }
+  .note strong{color:var(--ink)}
+
+  /* ---------- CTA ---------- */
+  .cta{
+    background:var(--ink);color:#f4f1ea;border-radius:24px;
+    padding:44px 46px;display:flex;align-items:center;justify-content:space-between;
+    gap:30px;margin-bottom:70px;
+  }
+  .cta h2{font:500 clamp(1.6rem,3.2vw,2.3rem)/1.15 var(--serif);margin:0 0 8px;letter-spacing:-.02em}
+  .cta h2 em{color:#b9c6d9;font-style:italic}
+  .cta p{margin:0;color:#b9b6ae;font-size:.9rem;line-height:1.6}
+  .cta .btn{background:#f4f1ea;color:var(--ink);flex:none}
+  .cta .btn:hover{background:#fff;transform:translateY(-1px)}
+
+  /* ---------- Footer ---------- */
+  .footer{
+    border-top:1px solid var(--line);padding:24px 0 44px;
+    color:var(--muted);font-size:.76rem;
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  }
+  .footer a:hover{color:var(--accent)}
+
+  @media (max-width:880px){
+    .demo-grid{grid-template-columns:1fr}
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .section-head{flex-direction:column;align-items:flex-start;gap:14px}
+    .section-lead{max-width:560px}
+    .cta{flex-direction:column;align-items:flex-start}
+  }
+  @media (max-width:620px){
+    .nav-links{gap:0}
+    .nav-links a:not(.nav-cta){display:none}
+    .nav-cta{min-height:40px;padding:0 15px}
+    .hero{padding:68px 0 50px}
+    .grid{grid-template-columns:1fr}
+    .item{min-height:145px}
+    .cta{padding:32px 26px}
+    .demo-body{padding:20px 20px 22px}
+    .footer{flex-direction:column;gap:8px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition:none!important;animation:none!important}
+    .demo-card:hover,.item:hover,.btn:hover{transform:none}
+  }
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="../index.html">Charléa <b>SOLUTIONS</b></a>
+  <nav class="nav-links" aria-label="Navegación de Solutions">
+    <a href="#demos">Demos en vivo</a>
+    <a href="#sectores">Sectores</a>
+    <a class="nav-cta" href="https://wa.me/50364219489?text=Hola%20Charl%C3%A9a%2C%20quiero%20una%20soluci%C3%B3n%20web%20para%20mi%20negocio." target="_blank" rel="noopener">Hablemos <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <div class="tag">Diseño web · Sistemas · Negocios</div>
+    <h1>Tu negocio merece<br>una solución <em>a su medida.</em></h1>
+    <p>Diseñamos páginas web y sistemas que ayudan a los negocios a mostrar sus servicios, recibir reservas y organizar mejor su día a día.</p>
+    <div class="hero-actions">
+      <a class="btn btn-dark" href="#demos">Ver demos en vivo <span aria-hidden="true">↓</span></a>
+      <a class="btn btn-line" href="https://wa.me/50364219489?text=Hola%20Charl%C3%A9a%2C%20quiero%20una%20soluci%C3%B3n%20web%20para%20mi%20negocio." target="_blank" rel="noopener">Hablemos de tu proyecto <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
+  <section class="wrap section" id="demos">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Demos en vivo</p>
+        <h2>Sistemas reales, listos para probar</h2>
+      </div>
+      <p class="section-lead">Explora dos proyectos completos: sitio público, panel administrativo y portal para el equipo. Sin instalar nada.</p>
+    </div>
+
+    <div class="demo-grid">
+      <article class="demo-card">
+        <a class="demo-cover" href="https://charlea-in.github.io/Barberia-Demo/" target="_blank" rel="noopener" aria-label="Abrir demo de Norte Barbería en una pestaña nueva">
+          <img src="../assets/covers/demo-barberia.jpg" alt="Portada del sitio de Norte Barbería con su propuesta Corte preciso, actitud clásica" width="800" height="500" loading="lazy" decoding="async">
+          <span class="demo-open">Abrir demo <span aria-hidden="true">↗</span></span>
+        </a>
+        <div class="demo-body">
+          <div class="demo-top">
+            <span class="demo-type">Barbería</span>
+            <span class="demo-status">Demo funcional</span>
+          </div>
+          <h3>Norte Barbería</h3>
+          <p>Sitio con reservas en línea, gestión de citas y panel para llevar clientes, servicios e ingresos del negocio.</p>
+          <ul class="demo-feats">
+            <li>Reservas online</li>
+            <li>Agenda y clientes</li>
+            <li>Ingresos y gastos</li>
+            <li>Google Sheets</li>
+          </ul>
+          <div class="demo-actions">
+            <a class="btn btn-accent" href="https://charlea-in.github.io/Barberia-Demo/" target="_blank" rel="noopener">Ver sitio <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-line" href="https://charlea-in.github.io/Barberia-Demo/admin.html" target="_blank" rel="noopener">Panel admin</a>
+            <a class="btn btn-line" href="https://charlea-in.github.io/Barberia-Demo/barbero.html" target="_blank" rel="noopener">Portal barbero</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="demo-card">
+        <a class="demo-cover" href="https://charlea-in.github.io/Salon-demo/" target="_blank" rel="noopener" aria-label="Abrir demo de Aurea Salón en una pestaña nueva">
+          <img src="../assets/covers/demo-salon.jpg" alt="Portada del sitio de Aurea Salón con su propuesta Ven como eres, sal brillando" width="800" height="500" loading="lazy" decoding="async">
+          <span class="demo-open">Abrir demo <span aria-hidden="true">↗</span></span>
+        </a>
+        <div class="demo-body">
+          <div class="demo-top">
+            <span class="demo-type">Salón de belleza</span>
+            <span class="demo-status">Demo funcional</span>
+          </div>
+          <h3>Aurea Salón</h3>
+          <p>Experiencia de reservas para servicios de belleza, con panel de administración y agenda personal para cada estilista.</p>
+          <ul class="demo-feats">
+            <li>Citas y servicios</li>
+            <li>Panel de la dueña</li>
+            <li>Portal de estilistas</li>
+            <li>Google Sheets</li>
+          </ul>
+          <div class="demo-actions">
+            <a class="btn btn-accent" href="https://charlea-in.github.io/Salon-demo/" target="_blank" rel="noopener">Ver sitio <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-line" href="https://charlea-in.github.io/Salon-demo/admin.html" target="_blank" rel="noopener">Panel admin</a>
+            <a class="btn btn-line" href="https://charlea-in.github.io/Salon-demo/estilista.html" target="_blank" rel="noopener">Portal estilista</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <p class="demo-note">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>
+      <span>Los paneles usan datos de demostración y se guardan en tu navegador. La clave de acceso aparece en la propia pantalla de inicio de sesión.</span>
+    </p>
+  </section>
+
+  <section class="wrap section" id="sectores">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Sectores</p>
+        <h2>Soluciones para distintos negocios</h2>
+      </div>
+      <p class="section-lead">Cada negocio funciona distinto. La página y el sistema se plantean según el servicio, el equipo y la operación diaria.</p>
+    </div>
+    <div class="grid">
+      <article class="item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1 20 20M8.1 15.9 20 4"/></svg>
+        <div><h3>Barberías y salones</h3><p>Reservas, agenda, clientes y control del negocio.</p></div>
+      </article>
+      <article class="item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.5-6.5A2 2 0 0 1 9.4 9h5.2a2 2 0 0 1 1.9 1.5L18 17"/><circle cx="7.5" cy="19" r="1.5"/><circle cx="16.5" cy="19" r="1.5"/></svg>
+        <div><h3>Renta de vehículos</h3><p>Catálogo, disponibilidad y solicitudes de reserva.</p></div>
+      </article>
+      <article class="item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M12 4v16M3 12h18"/></svg>
+        <div><h3>Canchas deportivas</h3><p>Horarios, canchas y gestión de reservaciones.</p></div>
+      </article>
+      <article class="item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v18M6 8h9a3 3 0 0 1 0 6H6"/><path d="M15 14l3 3-3 3"/></svg>
+        <div><h3>Restaurantes</h3><p>Menús digitales y herramientas para atender mejor.</p></div>
+      </article>
+      <article class="item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.5 5.3 5.8.8-4.2 4.1 1 5.8L12 16.3 6.9 19l1-5.8L3.7 9.1l5.8-.8z"/></svg>
+        <div><h3>Otros negocios</h3><p>Ideas adaptadas a las necesidades de cada proyecto.</p></div>
+      </article>
+      <article class="item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/><path d="M7 9h6M7 13h10"/></svg>
+        <div><h3>Páginas y sistemas</h3><p>Presencia web, catálogos y herramientas internas.</p></div>
+      </article>
+    </div>
+    <div class="note"><strong>Cada negocio funciona distinto.</strong> Por eso las páginas y sistemas se plantean según el servicio, el equipo y las necesidades de cada sector. Podemos empezar con una página y ampliarla después.</div>
+  </section>
+
+  <section class="wrap">
+    <div class="cta">
+      <div>
+        <h2>¿Tienes un negocio <em>como estos?</em></h2>
+        <p>Cuéntanos cómo trabajas hoy y te proponemos una solución sin compromiso.</p>
+      </div>
+      <a class="btn" href="https://wa.me/50364219489?text=Hola%20Charl%C3%A9a%2C%20quiero%20una%20soluci%C3%B3n%20web%20para%20mi%20negocio." target="_blank" rel="noopener">Hablemos por WhatsApp <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap footer">
+  <span>Charléa Solutions · El Salvador</span>
+  <span><a href="../index.html">Volver a Charléa ↗</a></span>
+</footer>
+</body>
+</html>
