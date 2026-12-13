@@ -3,42 +3,1338 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f7f6f2">
-  <meta name="description" content="Charléa crea invitaciones digitales, experiencias interactivas y soluciones web para negocios.">
-  <link rel="icon" type="image/png" href="./logo-charlea.png">
+  <meta name="theme-color" content="#f6f4ef">
+  <meta name="description" content="Charléa es un estudio digital en El Salvador: invitaciones digitales, experiencias interactivas y soluciones web para negocios.">
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
   <title>Charléa — Ideas que toman forma digital</title>
+  <script>document.documentElement.classList.add('js');</script>
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_SV">
+  <meta property="og:title" content="Charléa — Ideas que toman forma digital">
+  <meta property="og:description" content="Invitaciones digitales, bodas, experiencias interactivas y soluciones web. Cuatro formas de dar vida a tus ideas.">
+  <meta property="og:url" content="https://charlea-in.github.io/LandPage/">
+  <meta property="og:image" content="https://charlea-in.github.io/LandPage/logo-charlea.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://charlea-in.github.io/LandPage/">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Charléa",
+    "description": "Estudio digital en El Salvador: invitaciones digitales, bodas, experiencias interactivas y soluciones web para negocios.",
+    "url": "https://charlea-in.github.io/LandPage/",
+    "logo": "https://charlea-in.github.io/LandPage/logo-charlea.png",
+    "sameAs": ["https://www.instagram.com/charlea_in"]
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
   <style>
-    :root{--paper:#f7f6f2;--ink:#20201f;--muted:#686862;--line:#deddd6;--violet:#7863a8;--white:#fff;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
-    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:inline-flex;align-items:center;gap:12px;font-size:1.12rem;font-weight:700;letter-spacing:-.04em}.brand img{width:39px;height:39px;object-fit:contain;border-radius:50%}.brand span{font-family:var(--serif);font-weight:600}.nav-note{font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-    .hero{padding:96px 0 67px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:48px}.eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--violet);display:flex;align-items:center;gap:10px}.eyebrow:before{content:'';width:28px;height:1px;background:currentColor}.hero h1{font:500 clamp(3.2rem,7.2vw,6.2rem)/.99 var(--serif);letter-spacing:-.055em;margin:22px 0 23px;max-width:720px}.hero h1 em{color:var(--violet);font-weight:500}.hero-copy{max-width:495px;font-size:1.02rem;line-height:1.8;color:var(--muted);margin:0}.hero-art{height:385px;position:relative;display:grid;place-items:center}.orb{width:min(330px,72vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 36% 30%,#fff 0 13%,#e8e2f0 14% 40%,#d8d0e4 70%,#cbc1da 100%);position:relative;box-shadow:inset -23px -20px 45px #b4a8c7,0 28px 70px #4b3c651e}.orb:before,.orb:after{content:'';position:absolute;border:1px solid #fff9;border-radius:50%;inset:12% 2%;transform:rotate(-35deg)}.orb:after{inset:1% 16%;transform:rotate(38deg)}.orb-mark{position:absolute;font:600 5.5rem var(--serif);letter-spacing:-.1em;color:#fff;text-shadow:0 4px 20px #6e5a9330;z-index:1}.float{position:absolute;z-index:2;padding:13px 17px;border:1px solid #fff;background:#ffffffd9;backdrop-filter:blur(12px);border-radius:16px;box-shadow:0 12px 35px #39304412;font-size:.8rem}.float b{font-size:1.05rem}.float.one{top:50px;right:2%}.float.two{bottom:45px;left:1%}.float.three{right:0;bottom:90px}
-    .section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:22px}.section-head h2{font:500 clamp(1.9rem,3.8vw,2.8rem)/1.05 var(--serif);letter-spacing:-.04em;margin:0}.section-head p{margin:0;color:var(--muted);font-size:.85rem;max-width:320px;line-height:1.65}.brands{padding:10px 0 92px}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.card{--accent:#7863a8;min-height:340px;background:var(--white);border:1px solid var(--line);border-radius:19px;padding:24px;display:flex;flex-direction:column;position:relative;overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}.card:hover{transform:translateY(-5px);border-color:color-mix(in srgb,var(--accent),white 45%);box-shadow:0 22px 48px #24201a12}.card:before{content:'';position:absolute;width:165px;height:165px;border-radius:50%;right:-72px;top:74px;background:var(--tint,#efebf5);transition:transform .35s}.card:hover:before{transform:scale(1.14)}.card-top{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:1}.number{font-size:.7rem;letter-spacing:.1em;color:#8a8982}.icon{height:39px;width:39px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--accent);font-size:1.1rem}.card h3{font:600 1.72rem var(--serif);letter-spacing:-.04em;margin:52px 0 7px;position:relative;z-index:1}.card .category{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;position:relative;z-index:1}.card p{font-size:.86rem;line-height:1.7;color:var(--muted);margin:16px 0 23px;max-width:240px;position:relative;z-index:1}.card-link{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:15px;border-top:1px solid var(--line);font-size:.82rem;font-weight:700;position:relative;z-index:1}.card-link span:last-child{font-size:1.2rem;color:var(--accent);transition:transform .2s}.card:hover .card-link span:last-child{transform:translateX(4px)}.weddings{--accent:#a76e76;--tint:#f5e9e7}.digital{--accent:#547b78;--tint:#e7f0ec}.solutions{--accent:#617994;--tint:#eaf0f4}.smallprint{padding:20px 0 50px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:.75rem}.smallprint b{color:var(--ink);font-family:var(--serif);font-size:1.05rem}
-    @media(max-width:900px){.hero{grid-template-columns:1fr .75fr;gap:15px}.hero-art{height:320px}.cards{grid-template-columns:repeat(2,1fr)}.card{min-height:300px}.card h3{margin-top:35px}}@media(max-width:600px){.wrap{width:min(100% - 34px,480px)}.nav{height:70px}.nav-note{font-size:.62rem;letter-spacing:.08em}.brand img{width:34px;height:34px}.hero{padding:68px 0 50px;grid-template-columns:1fr;gap:8px}.hero h1{font-size:clamp(3rem,14vw,4.6rem)}.hero-copy{font-size:.94rem}.hero-art{height:285px;order:-1}.orb{width:220px}.orb-mark{font-size:4.2rem}.float.one{top:22px;right:2%}.float.two{bottom:22px;left:0}.float.three{right:0;bottom:44px}.section-head{display:block}.section-head p{margin-top:10px}.brands{padding-bottom:60px}.cards{grid-template-columns:1fr;gap:11px}.card{min-height:255px;padding:21px}.card h3{margin-top:28px}.smallprint{gap:15px;align-items:flex-start;flex-direction:column}}
-    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+    :root{
+      --paper:#f6f4ef;
+      --paper-deep:#efece4;
+      --surface:#fffdfa;
+      --ink:#1e1d1b;
+      --muted:#625f57;
+      --line:#e2dfd6;
+      --violet:#6b5b94;
+      --violet-soft:#efeaf7;
+      --gold:#c9a45f;
+      --radius:22px;
+      --serif:'Playfair Display',Georgia,serif;
+      --sans:'DM Sans',Arial,sans-serif;
+      --shadow-sm:0 10px 30px rgba(32,28,24,.06);
+      --shadow-md:0 22px 50px rgba(32,28,24,.10);
+      --ease:cubic-bezier(.22,.68,.2,1);
+    }
+
+    *,*::before,*::after{box-sizing:border-box}
+
+    html{
+      scroll-behavior:smooth;
+      scroll-padding-top:96px;
+      -webkit-text-size-adjust:100%;
+    }
+
+    body{
+      margin:0;
+      background:var(--paper);
+      color:var(--ink);
+      font-family:var(--sans);
+      font-size:16px;
+      line-height:1.6;
+      overflow-x:hidden;
+      -webkit-font-smoothing:antialiased;
+      text-rendering:optimizeLegibility;
+    }
+
+    img{max-width:100%;display:block}
+    a{color:inherit;text-decoration:none}
+    h1,h2,h3,h4,p,ul,ol,figure{margin:0}
+    ul,ol{padding:0;list-style:none}
+
+    ::selection{background:var(--violet);color:#fff}
+
+    :focus-visible{
+      outline:2px solid var(--violet);
+      outline-offset:3px;
+      border-radius:6px;
+    }
+
+    .wrap{width:min(1160px,calc(100% - 48px));margin-inline:auto}
+
+    .skip-link{
+      position:absolute;
+      left:16px;
+      top:-100px;
+      z-index:200;
+      padding:12px 18px;
+      border-radius:999px;
+      background:var(--ink);
+      color:var(--paper);
+      font-size:.85rem;
+      font-weight:600;
+    }
+    .skip-link:focus{top:12px}
+
+    .sr-only{
+      position:absolute;
+      width:1px;
+      height:1px;
+      padding:0;
+      margin:-1px;
+      overflow:hidden;
+      clip:rect(0,0,0,0);
+      white-space:nowrap;
+      border:0;
+    }
+
+    /* ---------- Buttons ---------- */
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:9px;
+      min-height:46px;
+      padding:13px 22px;
+      border-radius:999px;
+      border:1px solid transparent;
+      font:600 .9rem/1 var(--sans);
+      letter-spacing:.01em;
+      cursor:pointer;
+      transition:transform .22s var(--ease),background-color .22s var(--ease),
+                 color .22s var(--ease),border-color .22s var(--ease),box-shadow .22s var(--ease);
+    }
+    .btn svg{flex:none;transition:transform .22s var(--ease)}
+    .btn:hover svg{transform:translate(2px,-2px)}
+    .btn:active{transform:translateY(1px)}
+    .btn-primary{background:var(--ink);color:var(--paper);box-shadow:0 10px 24px rgba(30,29,27,.16)}
+    .btn-primary:hover{background:#0f0e0d;transform:translateY(-2px);box-shadow:0 16px 32px rgba(30,29,27,.2)}
+    .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+    .btn-ghost:hover{background:var(--surface);border-color:#cfc9bc;transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+    .btn-gold{background:#d8b878;color:#211f1c}
+    .btn-gold:hover{background:#e6c88d;transform:translateY(-2px);box-shadow:0 16px 34px rgba(0,0,0,.28)}
+    .btn-outline-light{background:transparent;color:#f4f1ea;border-color:rgba(255,255,255,.28)}
+    .btn-outline-light:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.45);transform:translateY(-2px)}
+    .btn-sm{min-height:42px;padding:11px 18px;font-size:.84rem}
+
+    /* ---------- Header ---------- */
+    .site-header{
+      position:sticky;
+      top:0;
+      z-index:100;
+      background:rgba(246,244,239,.82);
+      -webkit-backdrop-filter:blur(16px) saturate(160%);
+      backdrop-filter:blur(16px) saturate(160%);
+      border-bottom:1px solid var(--line);
+      transition:box-shadow .3s var(--ease),background-color .3s var(--ease);
+    }
+    .site-header.is-scrolled{
+      background:rgba(246,244,239,.94);
+      box-shadow:0 10px 30px rgba(32,28,24,.07);
+    }
+    .header-inner{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:24px;
+      height:78px;
+    }
+    .brand{
+      display:inline-flex;
+      align-items:center;
+      gap:11px;
+      font-weight:700;
+      letter-spacing:-.02em;
+      flex:none;
+    }
+    .brand img{
+      width:42px;
+      height:42px;
+      object-fit:contain;
+      filter:drop-shadow(0 3px 8px rgba(120,90,30,.22));
+    }
+    .brand-text{
+      display:flex;
+      flex-direction:column;
+      line-height:1;
+    }
+    .brand-text strong{
+      font:600 1.24rem/1 var(--serif);
+      letter-spacing:-.03em;
+    }
+    .brand-text span{
+      margin-top:5px;
+      font-size:.58rem;
+      letter-spacing:.2em;
+      text-transform:uppercase;
+      color:var(--muted);
+    }
+    .nav{
+      display:flex;
+      align-items:center;
+      gap:26px;
+    }
+    .nav a{
+      position:relative;
+      font-size:.86rem;
+      font-weight:500;
+      color:var(--muted);
+      padding:6px 0;
+      transition:color .2s var(--ease);
+    }
+    .nav a::after{
+      content:'';
+      position:absolute;
+      left:0;
+      bottom:0;
+      width:0;
+      height:1.5px;
+      background:var(--violet);
+      transition:width .25s var(--ease);
+    }
+    .nav a:hover{color:var(--ink)}
+    .nav a:hover::after{width:100%}
+
+    /* ---------- Hero ---------- */
+    .hero{
+      display:grid;
+      grid-template-columns:1.12fr .88fr;
+      align-items:center;
+      gap:44px;
+      padding:84px 0 88px;
+    }
+    .eyebrow{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      font-size:.71rem;
+      font-weight:700;
+      letter-spacing:.19em;
+      text-transform:uppercase;
+      color:var(--violet);
+    }
+    .eyebrow::before{
+      content:'';
+      width:26px;
+      height:1px;
+      background:currentColor;
+      flex:none;
+    }
+    .hero h1{
+      font:500 clamp(2.8rem,5.9vw,4.55rem)/.99 var(--serif);
+      letter-spacing:-.05em;
+      margin:20px 0 22px;
+      max-width:640px;
+    }
+    .hero h1 em{
+      font-style:italic;
+      color:var(--violet);
+    }
+    .hero-copy{
+      max-width:465px;
+      font-size:1.03rem;
+      line-height:1.75;
+      color:var(--muted);
+    }
+    .hero-actions{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      margin-top:32px;
+    }
+    .hero-meta{
+      display:flex;
+      flex-wrap:wrap;
+      align-items:center;
+      gap:8px 14px;
+      margin-top:30px;
+      font-size:.78rem;
+      letter-spacing:.035em;
+      color:var(--muted);
+    }
+    .hero-meta li{display:flex;align-items:center;gap:14px}
+    .hero-meta li:not(:last-child)::after{
+      content:'';
+      width:4px;
+      height:4px;
+      border-radius:50%;
+      background:var(--gold);
+    }
+
+    .hero-art{
+      position:relative;
+      min-height:492px;
+      display:grid;
+      place-items:center;
+    }
+    .shots{
+      position:relative;
+      width:100%;
+      height:470px;
+      animation:art-in .9s var(--ease) both;
+    }
+    .shot{
+      position:absolute;
+      overflow:hidden;
+      background:var(--surface);
+      border:6px solid #fff;
+      border-radius:18px;
+      box-shadow:0 26px 60px rgba(33,26,44,.20);
+      animation:float 7s ease-in-out infinite alternate;
+    }
+    .shot img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
+    .shot-a{
+      width:44%;
+      max-width:205px;
+      left:0;
+      top:9%;
+      transform:rotate(-8deg);
+      z-index:1;
+      animation-delay:-1.4s;
+    }
+    .shot-b{
+      width:52%;
+      max-width:244px;
+      left:50%;
+      top:0;
+      transform:translateX(-50%);
+      z-index:3;
+      animation-delay:-.4s;
+    }
+    .shot-c{
+      width:44%;
+      max-width:205px;
+      right:0;
+      top:13%;
+      transform:rotate(8deg);
+      z-index:2;
+      animation-delay:-2.4s;
+    }
+    .hero-chip{
+      position:absolute;
+      z-index:4;
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:10px 14px;
+      border:1px solid rgba(255,255,255,.9);
+      border-radius:999px;
+      background:rgba(255,255,255,.88);
+      -webkit-backdrop-filter:blur(12px);
+      backdrop-filter:blur(12px);
+      box-shadow:0 12px 30px rgba(33,26,44,.12);
+      font-size:.74rem;
+      font-weight:600;
+      white-space:nowrap;
+    }
+    .hero-chip svg{color:var(--violet);flex:none}
+    .chip-one{top:2%;left:0}
+    .chip-two{right:0;bottom:27%}
+    .seal-badge{
+      position:absolute;
+      z-index:4;
+      left:1%;
+      bottom:29%;
+      width:74px;
+      height:74px;
+      border-radius:50%;
+      background:#fff;
+      padding:4px;
+      box-shadow:0 14px 34px rgba(33,26,44,.18);
+    }
+    .seal-badge img{width:100%;height:100%;object-fit:contain}
+
+    @keyframes art-in{
+      from{opacity:0;transform:translateY(18px) scale(.98)}
+      to{opacity:1;transform:none}
+    }
+    @keyframes float{
+      from{translate:0 -4px}
+      to{translate:0 6px}
+    }
+
+    /* ---------- Ribbon ---------- */
+    .ribbon{
+      border-block:1px solid var(--line);
+      background:rgba(255,253,250,.55);
+      overflow:hidden;
+      padding:15px 0;
+    }
+    .ribbon-track{
+      display:flex;
+      width:max-content;
+      animation:marquee 30s linear infinite;
+    }
+    .ribbon:hover .ribbon-track{animation-play-state:paused}
+    .ribbon-group{
+      display:flex;
+      align-items:center;
+      gap:34px;
+      padding-right:34px;
+      flex:none;
+    }
+    .ribbon-group span{
+      font-size:.75rem;
+      font-weight:600;
+      letter-spacing:.18em;
+      text-transform:uppercase;
+      color:var(--muted);
+      white-space:nowrap;
+    }
+    .ribbon-group i{
+      width:5px;
+      height:5px;
+      border-radius:50%;
+      background:var(--gold);
+      flex:none;
+    }
+    @keyframes marquee{
+      from{transform:translateX(0)}
+      to{transform:translateX(-50%)}
+    }
+
+    /* ---------- Section headings ---------- */
+    .section{padding:92px 0 0}
+    .section-head{
+      display:flex;
+      align-items:flex-end;
+      justify-content:space-between;
+      gap:36px;
+      padding-top:22px;
+      border-top:1px solid var(--line);
+      margin-bottom:34px;
+    }
+    .section-head h2{
+      font:500 clamp(2rem,4vw,3rem)/1.05 var(--serif);
+      letter-spacing:-.04em;
+      margin-top:14px;
+    }
+    .section-head p{
+      max-width:330px;
+      font-size:.9rem;
+      line-height:1.7;
+      color:var(--muted);
+      padding-bottom:5px;
+    }
+
+    /* ---------- Brand cards ---------- */
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:16px;
+    }
+    .card{
+      --accent:#6b5b94;
+      --tint:#efeaf7;
+      position:relative;
+      display:flex;
+      flex-direction:column;
+      min-height:336px;
+      padding:23px;
+      background:var(--surface);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      overflow:hidden;
+      isolation:isolate;
+      transition:transform .28s var(--ease),box-shadow .28s var(--ease),border-color .28s var(--ease);
+    }
+    .card::before{
+      content:'';
+      position:absolute;
+      z-index:-1;
+      width:190px;
+      height:190px;
+      right:-80px;
+      top:56px;
+      border-radius:50%;
+      background:var(--tint);
+      transition:transform .4s var(--ease);
+    }
+    .card::after{
+      content:'';
+      position:absolute;
+      z-index:-1;
+      inset:0;
+      border-radius:inherit;
+      background:linear-gradient(180deg,transparent 55%,var(--tint));
+      opacity:0;
+      transition:opacity .3s var(--ease);
+    }
+    .card:hover,.card:focus-visible{
+      transform:translateY(-6px);
+      border-color:color-mix(in srgb,var(--accent) 38%,white);
+      box-shadow:var(--shadow-md);
+    }
+    .card:hover::before{transform:scale(1.18)}
+    .card:hover::after{opacity:.42}
+    .card-top{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+    }
+    .card-num{
+      font-size:.69rem;
+      font-weight:600;
+      letter-spacing:.14em;
+      color:#8d8a81;
+    }
+    .card-icon{
+      display:grid;
+      place-items:center;
+      width:42px;
+      height:42px;
+      border-radius:50%;
+      background:var(--tint);
+      color:var(--accent);
+    }
+    .card h3{
+      margin-top:52px;
+      font:600 1.82rem/1.05 var(--serif);
+      letter-spacing:-.035em;
+    }
+    .card-cat{
+      margin-top:6px;
+      font-size:.68rem;
+      font-weight:700;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+      color:var(--accent);
+    }
+    .card p{
+      max-width:230px;
+      margin:15px 0 24px;
+      font-size:.865rem;
+      line-height:1.68;
+      color:var(--muted);
+    }
+    .card-cta{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+      margin-top:auto;
+      padding-top:14px;
+      border-top:1px solid var(--line);
+      font-size:.83rem;
+      font-weight:700;
+    }
+    .card-cta svg{color:var(--accent);flex:none;transition:transform .22s var(--ease)}
+    .card:hover .card-cta svg{transform:translate(3px,-3px)}
+    .c-inv{--accent:#8a5361;--tint:#f5e9ec}
+    .c-wed{--accent:#8b6752;--tint:#f4ece3}
+    .c-dig{--accent:#3f6b66;--tint:#e4efec}
+    .c-sol{--accent:#4c617f;--tint:#e8eef5}
+
+    /* ---------- Selected work ---------- */
+    .work-grid{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:16px;
+    }
+    .work{
+      position:relative;
+      display:flex;
+      flex-direction:column;
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      overflow:hidden;
+      background:var(--surface);
+      transition:transform .28s var(--ease),box-shadow .28s var(--ease),border-color .28s var(--ease);
+    }
+    .work:hover,.work:focus-visible{
+      transform:translateY(-6px);
+      box-shadow:var(--shadow-md);
+      border-color:#d3ccbd;
+    }
+    .work-media{
+      position:relative;
+      overflow:hidden;
+      aspect-ratio:3/4;
+      background:var(--paper-deep);
+    }
+    .work-media img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      transition:transform .5s var(--ease);
+    }
+    .work:hover .work-media img{transform:scale(1.045)}
+    .work-tag{
+      position:absolute;
+      top:12px;
+      left:12px;
+      padding:6px 11px;
+      border-radius:999px;
+      background:rgba(255,255,255,.9);
+      -webkit-backdrop-filter:blur(8px);
+      backdrop-filter:blur(8px);
+      font-size:.66rem;
+      font-weight:700;
+      letter-spacing:.09em;
+      text-transform:uppercase;
+      color:var(--ink);
+    }
+    .work-info{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:10px;
+      padding:15px 16px 16px;
+    }
+    .work-info h3{
+      font:600 1.12rem/1.2 var(--serif);
+      letter-spacing:-.02em;
+    }
+    .work-info p{
+      margin-top:3px;
+      font-size:.72rem;
+      color:var(--muted);
+    }
+    .work-info svg{color:#8d8a81;flex:none;transition:transform .22s var(--ease)}
+    .work:hover .work-info svg{transform:translate(3px,-3px);color:var(--violet)}
+    .work-cta{
+      justify-content:center;
+      padding:24px;
+      background:
+        radial-gradient(120% 90% at 100% 0%,#e5dcf5 0%,transparent 60%),
+        var(--violet-soft);
+      border-color:#ddd3ee;
+    }
+    .work-cta .seal{
+      width:58px;
+      height:58px;
+      object-fit:contain;
+      filter:drop-shadow(0 8px 16px rgba(107,91,148,.18));
+    }
+    .work-cta h3{
+      margin-top:22px;
+      font:500 1.5rem/1.12 var(--serif);
+      letter-spacing:-.03em;
+      max-width:210px;
+    }
+    .work-cta p{
+      margin-top:12px;
+      font-size:.86rem;
+      line-height:1.65;
+      color:var(--muted);
+      max-width:230px;
+    }
+    .work-cta .link{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      margin-top:22px;
+      font-size:.85rem;
+      font-weight:700;
+      color:var(--violet);
+    }
+    .work-cta:hover .link svg{transform:translate(3px,-3px)}
+
+    /* ---------- Process ---------- */
+    .process{
+      margin-top:92px;
+      padding:82px 0 86px;
+      background:var(--paper-deep);
+      border-block:1px solid var(--line);
+    }
+    .process-head{
+      display:grid;
+      grid-template-columns:1fr .8fr;
+      align-items:end;
+      gap:36px;
+      margin-bottom:46px;
+    }
+    .process-head h2{
+      font:500 clamp(2rem,4vw,3rem)/1.05 var(--serif);
+      letter-spacing:-.04em;
+      margin-top:14px;
+      max-width:520px;
+    }
+    .process-head p{
+      max-width:340px;
+      font-size:.9rem;
+      line-height:1.7;
+      color:var(--muted);
+      padding-bottom:5px;
+    }
+    .steps{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:24px;
+    }
+    .steps li{
+      padding-top:22px;
+      border-top:1px solid #d9d4c8;
+    }
+    .steps .step-num{
+      font:500 2.1rem/1 var(--serif);
+      color:var(--violet);
+      letter-spacing:-.03em;
+    }
+    .steps h3{
+      margin-top:16px;
+      font-size:1.02rem;
+      font-weight:700;
+      letter-spacing:-.01em;
+    }
+    .steps p{
+      margin-top:8px;
+      font-size:.875rem;
+      line-height:1.68;
+      color:var(--muted);
+      max-width:300px;
+    }
+
+    /* ---------- CTA ---------- */
+    .cta-section{padding:96px 0}
+    .cta{
+      position:relative;
+      display:grid;
+      grid-template-columns:1.18fr .82fr;
+      align-items:center;
+      gap:44px;
+      padding:clamp(34px,5.6vw,62px);
+      border-radius:30px;
+      overflow:hidden;
+      background:#1f1d1a;
+      color:#f4f1ea;
+      isolation:isolate;
+    }
+    .cta::before{
+      content:'';
+      position:absolute;
+      z-index:-1;
+      width:520px;
+      height:520px;
+      right:-170px;
+      top:-260px;
+      border-radius:50%;
+      background:radial-gradient(circle,rgba(139,111,188,.38),transparent 68%);
+    }
+    .cta::after{
+      content:'';
+      position:absolute;
+      z-index:-1;
+      width:380px;
+      height:380px;
+      left:-220px;
+      bottom:-250px;
+      border-radius:50%;
+      background:radial-gradient(circle,rgba(201,164,95,.22),transparent 70%);
+    }
+    .cta .eyebrow{color:#d8b878}
+    .cta h2{
+      margin:16px 0 16px;
+      font:500 clamp(2.2rem,4.4vw,3.4rem)/1.04 var(--serif);
+      letter-spacing:-.04em;
+    }
+    .cta h2 em{font-style:italic;color:#d8b878}
+    .cta p{
+      max-width:430px;
+      font-size:.95rem;
+      line-height:1.72;
+      color:#bdb8ad;
+    }
+    .cta-actions{
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+      align-items:stretch;
+    }
+    .cta-actions .btn{width:100%}
+    .cta-note{
+      margin-top:8px;
+      font-size:.75rem;
+      text-align:center;
+      color:#9b968b;
+    }
+    .cta-seal{
+      width:66px;
+      height:66px;
+      object-fit:contain;
+      margin-bottom:22px;
+      filter:drop-shadow(0 10px 20px rgba(0,0,0,.32));
+    }
+
+    /* ---------- Footer ---------- */
+    .site-footer{
+      border-top:1px solid var(--line);
+      padding:62px 0 26px;
+    }
+    .footer-grid{
+      display:grid;
+      grid-template-columns:1.6fr .8fr 1fr;
+      gap:40px;
+    }
+    .footer-brand p{
+      max-width:290px;
+      margin-top:16px;
+      font-size:.9rem;
+      line-height:1.7;
+      color:var(--muted);
+    }
+    .footer-brand .brand img{width:40px;height:40px}
+    .footer-col h3{
+      font-size:.69rem;
+      font-weight:700;
+      letter-spacing:.16em;
+      text-transform:uppercase;
+      color:var(--muted);
+    }
+    .footer-col ul{margin-top:16px;display:grid;gap:10px}
+    .footer-col a{
+      display:inline-flex;
+      align-items:center;
+      gap:7px;
+      font-size:.88rem;
+      color:var(--muted);
+      transition:color .2s var(--ease);
+    }
+    .footer-col a:hover{color:var(--violet)}
+    .footer-static{font-size:.88rem;color:var(--muted)}
+    .footer-col a svg{flex:none;opacity:.7}
+    .footer-bottom{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:18px;
+      flex-wrap:wrap;
+      margin-top:52px;
+      padding-top:20px;
+      border-top:1px solid var(--line);
+      font-size:.75rem;
+      color:var(--muted);
+    }
+    .back-top{
+      display:inline-flex;
+      align-items:center;
+      gap:6px;
+      font-weight:600;
+      color:var(--ink);
+    }
+    .back-top:hover{color:var(--violet)}
+
+    /* ---------- Motion / reveal ---------- */
+    @keyframes reveal-in{
+      from{opacity:0;translate:0 20px}
+      to{opacity:1;translate:0 0}
+    }
+    .js .reveal{opacity:0}
+    .js .reveal.is-in{
+      animation:reveal-in .7s var(--ease) both;
+      animation-delay:var(--delay,0s);
+    }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width:1040px){
+      .hero{gap:28px}
+      .hero-art{min-height:430px}
+      .shots{height:410px}
+      .shot-a{left:2%;width:42%}
+      .shot-b{width:50%}
+      .shot-c{right:2%;width:42%}
+      .chip-one{left:2%}
+      .chip-two{right:2%}
+    }
+
+    @media (max-width:940px){
+      .hero{grid-template-columns:1fr;gap:46px}
+      .hero h1{max-width:720px}
+      .hero-copy{max-width:560px}
+      .hero-art{min-height:430px;max-width:560px;margin-inline:auto;width:100%}
+      .shots{height:410px}
+      .shot-a{left:0;width:44%}
+      .shot-b{width:52%}
+      .shot-c{right:0;width:44%}
+      .chip-one{left:0}
+      .chip-two{right:0}
+      .cards{grid-template-columns:repeat(2,1fr)}
+      .work-grid{grid-template-columns:repeat(2,1fr)}
+      .card{min-height:300px}
+      .card h3{margin-top:38px}
+      .work-media{aspect-ratio:4/5}
+    }
+
+    @media (max-width:880px){
+      .nav{display:none}
+      .hero{grid-template-columns:1fr;gap:52px;padding:64px 0 72px}
+      .hero h1{max-width:720px}
+      .hero-copy{max-width:560px}
+      .hero-art{min-height:430px;max-width:560px;margin-inline:auto;width:100%}
+      .shots{height:410px}
+      .section-head{display:block}
+      .section-head p{margin-top:14px;max-width:460px;padding-bottom:0}
+      .process{margin-top:80px}
+      .process-head{grid-template-columns:1fr;gap:16px}
+      .process-head p{max-width:480px;padding-bottom:0}
+      .steps{grid-template-columns:1fr;gap:0}
+      .steps li{padding:22px 0;border-top:1px solid #d9d4c8}
+      .steps li:first-child{padding-top:22px}
+      .cta{grid-template-columns:1fr;gap:34px}
+      .cta-actions{max-width:360px}
+      .footer-grid{grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+    }
+
+    @media (max-width:620px){
+      .wrap{width:calc(100% - 40px)}
+      .header-inner{height:70px;gap:12px}
+      .brand img{width:38px;height:38px}
+      .brand-text strong{font-size:1.14rem}
+      .brand-text span{display:none}
+      .brand .btn{min-height:40px;padding:10px 15px;font-size:.8rem}
+      .hero{padding:52px 0 62px;gap:42px}
+      .hero h1{font-size:clamp(2.25rem,10.3vw,3.6rem)}
+      .hero-actions .btn{flex:1 1 190px}
+      .hero-meta{margin-top:24px;font-size:.73rem}
+      .hero-art{min-height:366px}
+      .shots{height:350px}
+      .shot{border-width:5px;border-radius:15px}
+      .shot-a,.shot-c{max-width:170px}
+      .shot-b{max-width:205px}
+      .hero-chip{font-size:.68rem;padding:8px 12px}
+      .chip-one{top:0}
+      .chip-two{bottom:24%}
+      .seal-badge{width:58px;height:58px;left:0;bottom:26%}
+      .ribbon-group{gap:22px;padding-right:22px}
+      .ribbon-group span{font-size:.68rem}
+      .section{padding-top:72px}
+      .cards{grid-template-columns:1fr;gap:12px}
+      .card{min-height:auto;padding:21px}
+      .card h3{margin-top:30px}
+      .card::before{width:150px;height:150px;right:-64px;top:52px}
+      .work-grid{grid-template-columns:1fr;gap:12px}
+      .work-media{aspect-ratio:4/5}
+      .work-cta{padding:26px}
+      .process{padding:64px 0 68px;margin-top:72px}
+      .cta-section{padding:72px 0}
+      .cta{border-radius:24px;gap:30px}
+      .cta h2{font-size:clamp(2rem,9vw,2.8rem)}
+      .footer-grid{grid-template-columns:1fr 1fr;gap:30px 24px}
+      .footer-brand{grid-column:1/-1}
+      .footer-bottom{margin-top:38px;justify-content:flex-start}
+    }
+
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      *,*::before,*::after{
+        animation-duration:.01ms!important;
+        animation-iteration-count:1!important;
+        transition-duration:.01ms!important;
+      }
+      .js .reveal{opacity:1}
+      .js .reveal.is-in{animation:none}
+      .ribbon-track{animation:none;flex-wrap:wrap;width:100%;justify-content:center;gap:14px 26px}
+      .ribbon-group{flex-wrap:wrap;justify-content:center;padding-right:0}
+      .ribbon-group + .ribbon-group{display:none}
+    }
   </style>
 </head>
 <body>
-  <header class="wrap nav">
-    <a class="brand" href="./index.html" aria-label="Charléa, inicio"><img src="./logo-charlea.png" alt=""><span>Charléa</span></a>
-    <span class="nav-note">Ideas que toman forma digital</span>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="./index.html">
+        <img src="./assets/logo-seal.png" alt="" width="42" height="42">
+        <span class="brand-text">
+          <strong>Charléa</strong>
+          <span>Estudio digital</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Secciones del sitio">
+        <a href="#marcas">Marcas</a>
+        <a href="#trabajo">Trabajo</a>
+        <a href="#proceso">Proceso</a>
+      </nav>
+
+      <a class="btn btn-primary btn-sm" href="https://wa.me/50364219489?text=Hola%20Charl%C3%A9a%2C%20tengo%20una%20idea%20y%20me%20gustar%C3%ADa%20conversar." target="_blank" rel="noopener">
+        Hablemos
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+      </a>
+    </div>
   </header>
-  <main>
+
+  <main id="contenido">
+    <!-- HERO -->
     <section class="wrap hero" aria-labelledby="main-title">
-      <div><div class="eyebrow">Un universo de posibilidades</div><h1>Lo que imaginas,<br><em>lo hacemos digital.</em></h1><p class="hero-copy">Creamos experiencias y herramientas digitales para celebrar momentos, jugar, conectar con clientes y hacer crecer ideas.</p></div>
-      <div class="hero-art" aria-hidden="true"><div class="orb"></div><div class="orb-mark">Ch.</div><div class="float one"><b>Ideas</b><br>con intención</div><div class="float two"><b>Diseño</b><br>hecho para ti</div><div class="float three">✦ &nbsp; Digital</div></div>
+      <div>
+        <p class="eyebrow">Estudio digital · El Salvador</p>
+        <h1 id="main-title">Lo que imaginas,<br><em>lo hacemos digital.</em></h1>
+        <p class="hero-copy">Invitaciones que emocionan, experiencias para jugar y soluciones web para negocios. Cuatro formas de dar vida a tus ideas.</p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#marcas">
+            Explorar nuestras marcas
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="https://wa.me/50364219489?text=Hola%20Charl%C3%A9a%2C%20tengo%20una%20idea%20y%20me%20gustar%C3%ADa%20conversar." target="_blank" rel="noopener">
+            Hablemos de tu idea
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </a>
+        </div>
+
+        <ul class="hero-meta" aria-label="Especialidades">
+          <li>Invitaciones digitales</li>
+          <li>Bodas</li>
+          <li>Experiencias web</li>
+          <li>Sitios para negocios</li>
+        </ul>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="shots">
+          <figure class="shot shot-a">
+            <img src="./assets/thumb-birthday.jpg" alt="" width="420" height="525" fetchpriority="high">
+          </figure>
+          <figure class="shot shot-b">
+            <img src="./assets/thumb-wedding.jpg" alt="" width="420" height="525" fetchpriority="high">
+          </figure>
+          <figure class="shot shot-c">
+            <img src="./assets/thumb-xv.jpg" alt="" width="420" height="525" fetchpriority="high">
+          </figure>
+        </div>
+        <span class="hero-chip chip-one">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          Invitaciones digitales
+        </span>
+        <span class="hero-chip chip-two">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3Z"/></svg>
+          Diseño a tu medida
+        </span>
+        <span class="seal-badge">
+          <img src="./assets/logo-seal.png" alt="" width="74" height="74" loading="lazy">
+        </span>
+      </div>
     </section>
-    <section class="wrap brands" aria-labelledby="brand-title"><div class="section-head"><h2 id="brand-title">Conoce Charléa</h2><p>Cuatro espacios especializados. Elige el que conecta con lo que buscas.</p></div>
+
+    <!-- RIBBON -->
+    <div class="ribbon" aria-hidden="true">
+      <div class="ribbon-track">
+        <div class="ribbon-group">
+          <span>Invitaciones</span><i></i>
+          <span>Weddings</span><i></i>
+          <span>Digital</span><i></i>
+          <span>Solutions</span><i></i>
+          <span>Diseño a medida</span><i></i>
+        </div>
+        <div class="ribbon-group">
+          <span>Invitaciones</span><i></i>
+          <span>Weddings</span><i></i>
+          <span>Digital</span><i></i>
+          <span>Solutions</span><i></i>
+          <span>Diseño a medida</span><i></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- BRANDS -->
+    <section class="wrap section" id="marcas" aria-labelledby="brand-title">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">Nuestro universo</p>
+          <h2 id="brand-title">Cuatro formas de crear contigo</h2>
+        </div>
+        <p>Un mismo estudio, cuatro especialidades. Elige el espacio que conecta con lo que buscas.</p>
+      </div>
+
       <div class="cards">
-        <a class="card invitations" href="./invitaciones.html"><div class="card-top"><span class="number">01 / CELEBRACIONES</span><span class="icon">✳</span></div><h3>Invitaciones</h3><span class="category">Charléa Invitaciones</span><p>Invitaciones digitales para cumpleaños, XV años y cada ocasión especial.</p><div class="card-link"><span>Descubrir invitaciones</span><span>↗</span></div></a>
-        <a class="card weddings" href="./Charleaweedings/index.html"><div class="card-top"><span class="number">02 / BODAS</span><span class="icon">♡</span></div><h3>Weddings</h3><span class="category">Charléa Weddings</span><p>Una experiencia personal para anunciar bodas, compromisos y su gran historia.</p><div class="card-link"><span>Descubrir Weddings</span><span>↗</span></div></a>
-        <a class="card digital" href="./digital.html"><div class="card-top"><span class="number">03 / EXPERIENCIAS</span><span class="icon">✧</span></div><h3>Digital</h3><span class="category">Charléa Digital</span><p>Juegos electrónicos y experiencias interactivas para compartir y disfrutar.</p><div class="card-link"><span>Explorar experiencias</span><span>↗</span></div></a>
-        <a class="card solutions" href="./solutions.html"><div class="card-top"><span class="number">04 / NEGOCIOS</span><span class="icon">⌘</span></div><h3>Solutions</h3><span class="category">Charléa Solutions</span><p>Páginas web y sistemas digitales pensados para las necesidades de cada negocio.</p><div class="card-link"><span>Conocer soluciones</span><span>↗</span></div></a>
+        <a class="card c-inv reveal" href="./invitaciones.html" style="--delay:.02s">
+          <span class="card-top">
+            <span class="card-num">01 / CELEBRACIONES</span>
+            <span class="card-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            </span>
+          </span>
+          <h3>Invitaciones</h3>
+          <span class="card-cat">Charléa Invitaciones</span>
+          <p>Invitaciones digitales para cumpleaños, XV años y cada ocasión especial.</p>
+          <span class="card-cta">
+            Descubrir invitaciones
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </span>
+        </a>
+
+        <a class="card c-wed reveal" href="./Charleaweedings/index.html" style="--delay:.06s">
+          <span class="card-top">
+            <span class="card-num">02 / BODAS</span>
+            <span class="card-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="14" r="5"/><circle cx="15" cy="10" r="5"/></svg>
+            </span>
+          </span>
+          <h3>Weddings</h3>
+          <span class="card-cat">Charléa Weddings</span>
+          <p>Una experiencia personal para anunciar bodas, compromisos y su gran historia.</p>
+          <span class="card-cta">
+            Descubrir Weddings
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </span>
+        </a>
+
+        <a class="card c-dig reveal" href="./digital.html" style="--delay:.1s">
+          <span class="card-top">
+            <span class="card-num">03 / EXPERIENCIAS</span>
+            <span class="card-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13h4"/><path d="M10 11v4"/><path d="M16.5 12h.01"/><path d="M18.5 14h.01"/><rect x="2" y="7" width="20" height="11" rx="4"/><path d="M7 18v2"/><path d="M17 18v2"/></svg>
+            </span>
+          </span>
+          <h3>Digital</h3>
+          <span class="card-cat">Charléa Digital</span>
+          <p>Juegos electrónicos y experiencias interactivas para compartir y disfrutar.</p>
+          <span class="card-cta">
+            Explorar experiencias
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </span>
+        </a>
+
+        <a class="card c-sol reveal" href="./solutions.html" style="--delay:.14s">
+          <span class="card-top">
+            <span class="card-num">04 / NEGOCIOS</span>
+            <span class="card-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M7 6.5h.01"/><path d="M10 6.5h.01"/><path d="M8 13h8"/><path d="M8 16.5h5"/></svg>
+            </span>
+          </span>
+          <h3>Solutions</h3>
+          <span class="card-cat">Charléa Solutions</span>
+          <p>Páginas web y sistemas digitales pensados para las necesidades de cada negocio.</p>
+          <span class="card-cta">
+            Conocer soluciones
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK -->
+    <section class="wrap section" id="trabajo" aria-labelledby="work-title">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">Trabajo reciente</p>
+          <h2 id="work-title">Ideas que ya cobraron vida</h2>
+        </div>
+        <p>Una muestra de los estilos y detalles que creamos para celebraciones reales.</p>
+      </div>
+
+      <div class="work-grid">
+        <a class="work reveal" href="./demo2/index.html" target="_blank" rel="noopener">
+          <div class="work-media">
+            <img src="./assets/work-birthday.jpg" alt="Invitación digital de cumpleaños con discoballs, globos de 19 y foto" width="640" height="1138" loading="lazy" decoding="async">
+            <span class="work-tag">Invitaciones</span>
+          </div>
+          <div class="work-info">
+            <div>
+              <h3>Jacky's 19</h3>
+              <p>Cumpleaños · Plantilla digital</p>
+            </div>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </div>
+        </a>
+
+        <a class="work reveal" href="./demo4/index.html" target="_blank" rel="noopener" style="--delay:.05s">
+          <div class="work-media">
+            <img src="./assets/work-wedding.jpg" alt="Pareja abrazada en la playa al atardecer, portada de una invitación de boda" width="640" height="884" loading="lazy" decoding="async">
+            <span class="work-tag">Weddings</span>
+          </div>
+          <div class="work-info">
+            <div>
+              <h3>Boda en la playa</h3>
+              <p>Wedding · Experiencia completa</p>
+            </div>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </div>
+        </a>
+
+        <a class="work reveal" href="./demo3/index.html" target="_blank" rel="noopener" style="--delay:.1s">
+          <div class="work-media">
+            <img src="./assets/work-xv.jpg" alt="Niña corriendo en un parque, retrato para una invitación de XV años" width="576" height="768" loading="lazy" decoding="async">
+            <span class="work-tag">Invitaciones</span>
+          </div>
+          <div class="work-info">
+            <div>
+              <h3>XV Años</h3>
+              <p>Celebración · Diseño personalizado</p>
+            </div>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </div>
+        </a>
+
+        <a class="work work-cta reveal" href="https://wa.me/50364219489?text=Hola%20Charl%C3%A9a%2C%20quiero%20crear%20una%20invitaci%C3%B3n%20digital." target="_blank" rel="noopener" style="--delay:.15s">
+          <img class="seal" src="./assets/logo-seal.png" alt="" width="58" height="58" loading="lazy">
+          <div>
+            <h3>Tu proyecto puede ser el próximo</h3>
+            <p>Cuéntanos qué celebras o qué negocio quieres hacer crecer.</p>
+            <span class="link">
+              Cuéntanos tu idea
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+            </span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process" id="proceso" aria-labelledby="process-title">
+      <div class="wrap">
+        <div class="process-head reveal">
+          <div>
+            <p class="eyebrow">Cómo trabajamos</p>
+            <h2 id="process-title">De la idea a la pantalla, sin complicaciones.</h2>
+          </div>
+          <p>Un proceso cercano y claro: tú cuentas la historia, nosotros encontramos la forma digital de contarla.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="reveal">
+            <span class="step-num">01</span>
+            <h3>Conversamos</h3>
+            <p>Escuchamos tu idea, la ocasión o las necesidades de tu negocio para entender qué necesitas.</p>
+          </li>
+          <li class="reveal" style="--delay:.07s">
+            <span class="step-num">02</span>
+            <h3>Diseñamos</h3>
+            <p>Elegimos juntos el estilo, los colores y los detalles que harán única tu experiencia digital.</p>
+          </li>
+          <li class="reveal" style="--delay:.14s">
+            <span class="step-num">03</span>
+            <h3>Entregamos</h3>
+            <p>Recibes tu proyecto listo para compartir: un enlace, una página o una herramienta hecha a tu medida.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="wrap cta-section" aria-labelledby="cta-title">
+      <div class="cta reveal">
+        <div>
+          <img class="cta-seal" src="./assets/logo-seal.png" alt="" width="66" height="66" loading="lazy">
+          <p class="eyebrow">Hablemos</p>
+          <h2 id="cta-title">¿Tienes una idea?<br><em>Hagámosla digital.</em></h2>
+          <p>Cuéntanos qué imaginas y te ayudamos a encontrar la mejor forma de hacerlo realidad.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-gold" href="https://wa.me/50364219489?text=Hola%20Charl%C3%A9a%2C%20tengo%20una%20idea%20y%20me%20gustar%C3%ADa%20conversar." target="_blank" rel="noopener">
+            Escríbenos por WhatsApp
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </a>
+          <a class="btn btn-outline-light" href="https://www.instagram.com/charlea_in" target="_blank" rel="noopener">
+            Ver Instagram
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>
+          </a>
+          <span class="cta-note">También atendemos por Instagram</span>
+        </div>
       </div>
     </section>
   </main>
-  <footer class="wrap smallprint"><b>Charléa</b><span>Diseñado con intención · El Salvador · © 2026</span></footer>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="./index.html">
+            <img src="./assets/logo-seal.png" alt="" width="40" height="40" loading="lazy">
+            <span class="brand-text">
+              <strong>Charléa</strong>
+              <span>Ideas que toman forma digital</span>
+            </span>
+          </a>
+          <p>Invitaciones, experiencias y soluciones web creadas con intención desde El Salvador.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Marcas</h3>
+          <ul>
+            <li><a href="./invitaciones.html">Invitaciones</a></li>
+            <li><a href="./Charleaweedings/index.html">Weddings</a></li>
+            <li><a href="./digital.html">Digital</a></li>
+            <li><a href="./solutions.html">Solutions</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contacto</h3>
+          <ul>
+            <li>
+              <a href="https://wa.me/50364219489?text=Hola%20Charl%C3%A9a%2C%20tengo%20una%20idea%20y%20me%20gustar%C3%ADa%20conversar." target="_blank" rel="noopener">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.3A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+                WhatsApp
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/charlea_in" target="_blank" rel="noopener">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>
+                @charlea_in
+              </a>
+            </li>
+            <li><span class="footer-static">El Salvador</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Charléa · Diseñado con intención</span>
+        <span>Invitaciones · Weddings · Digital · Solutions</span>
+        <a class="back-top" href="#top">
+          Volver arriba
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const header = document.querySelector('.site-header');
+    const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 8);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+
+    const year = document.getElementById('year');
+    if (year) year.textContent = new Date().getFullYear();
+
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const items = document.querySelectorAll('.reveal');
+
+    if (reduceMotion || !('IntersectionObserver' in window)) {
+      items.forEach(el => el.classList.add('is-in'));
+    } else {
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-in');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+
+      items.forEach(el => observer.observe(el));
+    }
+  </script>
 </body>
 </html>
