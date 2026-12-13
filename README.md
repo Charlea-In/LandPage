@@ -1,24 +1,53 @@
 # Charléa
 
-Sitio web de Charléa con una página principal y páginas independientes para cada línea de la marca.
+Sitio web de Charléa: una portada principal, una página por cada línea de la marca y una carpeta con las invitaciones de demostración.
 
 ## Página principal
 
 [https://charlea-in.github.io/LandPage/](https://charlea-in.github.io/LandPage/)
 
+## Estructura del repositorio
+
+```
+/
+├── index.html                  Portada principal
+├── marcas/
+│   ├── invitaciones.html       Charléa Invitaciones
+│   ├── weddings/index.html     Charléa Weddings
+│   ├── digital.html            Charléa Digital
+│   └── solutions.html          Charléa Solutions
+├── demos/
+│   ├── compromiso-jacky-charlie/
+│   ├── cumpleanos-jacky-19/
+│   ├── xv-anos/
+│   ├── boda-sofia-alejandro/
+│   └── cumpleanos-17/
+├── assets/
+│   ├── brand/                  Logos, sello y favicon
+│   └── covers/                 Imágenes de la portada
+└── README.md
+```
+
+Las carpetas antiguas (`demo1`–`demo5`, `Charleaweedings`) y los archivos `invitaciones.html`, `digital.html` y `solutions.html` de la raíz se conservan como **redirecciones** para que los enlaces y códigos QR ya compartidos sigan funcionando.
+
 ## Páginas de cada marca
 
-- [Charléa Invitaciones](https://charlea-in.github.io/LandPage/invitaciones.html) — cumpleaños, XV años y otras celebraciones. Edita `invitaciones.html`.
-- [Charléa Weddings](https://charlea-in.github.io/LandPage/Charleaweedings/) — bodas y compromisos. Edita `Charleaweedings/index.html`.
-- [Charléa Digital](https://charlea-in.github.io/LandPage/digital.html) — juegos y experiencias interactivas. Edita `digital.html`.
-- [Charléa Solutions](https://charlea-in.github.io/LandPage/solutions.html) — páginas web y sistemas para negocios. Edita `solutions.html`.
+- [Charléa Invitaciones](https://charlea-in.github.io/LandPage/marcas/invitaciones.html) — cumpleaños, XV años y otras celebraciones. Edita `marcas/invitaciones.html`.
+- [Charléa Weddings](https://charlea-in.github.io/LandPage/marcas/weddings/) — bodas y compromisos. Edita `marcas/weddings/index.html`.
+- [Charléa Digital](https://charlea-in.github.io/LandPage/marcas/digital.html) — juegos y experiencias interactivas. Edita `marcas/digital.html`.
+- [Charléa Solutions](https://charlea-in.github.io/LandPage/marcas/solutions.html) — páginas web y sistemas para negocios. Edita `marcas/solutions.html`.
 
 ## ¿Qué archivo cambio?
 
 - **Portada, descripción de las marcas o enlaces:** `index.html`.
 - **Contenido de una submarca:** edita únicamente el HTML indicado arriba. Las páginas son independientes.
-- **Imágenes y otros recursos:** conserva las rutas relativas. La portada usa `logo-charlea.png`; Invitaciones también utiliza las carpetas `demo1` a `demo5` y `Charleaweedings`.
-- **Agregar una submarca:** crea su propio archivo HTML, agrega una tarjeta y su enlace en `index.html`, y añade la nueva URL a esta lista.
+- **Invitaciones de demostración:** viven en `demos/`. Cada carpeta es autocontenida e incluye su propio `index.html` y sus imágenes o audio.
+- **Logos, sello y favicon:** `assets/brand/`.
+- **Imágenes de la portada:** `assets/covers/`.
+- **Agregar una submarca:** crea su página en `marcas/`, agrega una tarjeta y su enlace en `index.html`, y añade la nueva URL a esta lista.
+- **Agregar una demo:** crea su carpeta dentro de `demos/` y enlázala desde la página de la marca correspondiente.
+
+Conserva las rutas relativas: cada página usa `../` para llegar a `assets/` o `demos/` según su ubicación.
 
 ## Publicar cambios
 
